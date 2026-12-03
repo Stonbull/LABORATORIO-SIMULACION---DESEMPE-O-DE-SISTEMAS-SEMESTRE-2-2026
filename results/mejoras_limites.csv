@@ -1,0 +1,5 @@
+escenario,factor_limite,pacientes_dia_limite,nodo_con_mayor_espera_en_el_camino_del_umbral,nodo_con_mayor_espera_global
+A_refuerzo_punta_07_09,1.215317412933761,194.45078606940174,Toma,Toma
+B_tercer_servidor_permanente,1.2214784476529092,195.4365516244655,Toma,Toma
+Base,1.026057306433074,164.16916902929185,Admision,Admision
+C_refuerzo_admision_y_toma_07_09,1.5713226876949473,251.41163003119158,Admision,Analisis
