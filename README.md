@@ -155,11 +155,6 @@ A mantiene el umbral en ambos escenarios de estrés y C conserva más holgura. L
 
 Supuestos: 22 días hábiles/mes; ticket $17.030 (hemograma + glicemia + perfil lipídico, 100 % Fonasa); 2 personas en Admisión, 3 en Toma y 2 tecnólogos médicos; costo empresa 1,25; reactivos 30 % del ingreso; otros costos 15 %. El detalle, las fórmulas y la sensibilidad están en `economia/economia_laboratorio.xlsx`. Con 160 pacientes/día los ingresos cubren sueldos y operación y dejan margen; el punto de equilibrio es 50,3 pacientes/día.
 
-## Presentación
-`presentacion/Presentacion_Trabajo_2_INFB8091.pptx` contiene 17 slides en 16:9 con el logo y la paleta institucional UTEM (azul `#004EAA`, verde `#78BF26`, azul oscuro `#0B2341`). Cubre los cuatro puntos exigidos: problema, decisiones de diseño, evidencia de cumplimiento y justificación de supuestos/cálculos. Incluye tablas de W/L/Wq/Lq/ρ, validación, límites de carga, comparación pareada A-B, sensibilidad de supuestos, economía y limitaciones.
-
-La presentación se entrega en PPTX y en PDF (`presentacion/Presentacion_Trabajo_2_INFB8091.pdf`). La herramienta que genera el deck es local y no se versiona, para que el repositorio contenga solo código, resultados y entregables. La portada y el cierre ya incluyen los nombres, la sección 411 y la URL del repositorio. El guion hablado está en `docs/dialogo_presentacion.md`; la asignación de expositores y las preguntas probables, en `docs/presentacion.md`.
-
 ## Conclusiones y recomendación
 - El escenario base cumple el umbral estricto en carga nominal (P90 9,55 min < 10), pero con poco margen: a 1,1× ya lo incumple (11,09 min).
 - El cuello de botella es **Admisión** en la punta; Toma, Análisis y Validación tienen holgura en la carga nominal.
